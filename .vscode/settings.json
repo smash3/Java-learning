@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "javase/src",
+        "javase/module3/src"
+    ],
+    "java.project.outputPath": "javase/bin",
+    "java.project.referencedLibraries": [
+        "javase/lib/**/*.jar"
+    ],
+    "files.autoSave": "onFocusChange"
+}
