@@ -20,6 +20,5 @@ public class guessnumber {
                 break;
                 }
             }
-            sc.close();//111
-    }
+            sc.close();
 }
