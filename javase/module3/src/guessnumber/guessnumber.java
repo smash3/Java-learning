@@ -19,6 +19,9 @@ public class guessnumber {
                 System.out.println("恭喜你猜对了");
                 break;
                 }
-            }
+        }
             sc.close();
+            System.out.println("游戏结束");
+    }
 }
+
